@@ -1,0 +1,102 @@
+<img src="https://prod-edx-ai-translations-assets.s3.amazonaws.com/google-translate.png" alt="Traduit par le logo Google"><br><br>[GÉNÉRÉ AUTOMATIQUEMENT ]<br>[LECTURE DE MUSIQUE]
+INTERVENANT : OK, nous avons donc vu jusqu'à présent que cela fonctionnait
+sont ces éléments constitutifs de programmes qui prennent des entrées et produisent des résultats.
+Maintenant, il s'avère qu'en y regardant de plus près,
+les fonctions peuvent produire deux types de sorties.
+Un type est une valeur de retour.
+Et l’un d’entre eux est un effet secondaire.
+Donc dans ce court métrage, nous examinerons de plus près les valeurs de retour
+et ce qu'ils peuvent faire pour rendre nos programmes plus flexibles à mesure que vous partez
+et écrire des programmes plus complexes au fil du temps.
+Maintenant, ici, j'ai une fonction appelée Greet, où Greet prend une entrée,
+comme vous pouvez le voir sur la première ligne.
+Maintenant, la fonction fait quelque chose de très simple.
+En gros, il pose la question "Bonjour".
+ce texte « bonjour », est-il dans l'entrée ?
+Et si c'est le cas, il affichera sur le terminal "bonjour, là" en réponse.
+Sinon, il dira « Je ne suis pas sûr de ce que vous voulez dire ».
+C'est ainsi que si "bonjour" n'est pas dans l'entrée, c'est
+je vais dire "Je ne sais pas de quoi vous parlez", ce qui est bien.
+Il s’agit d’un chatbot très simple, si vous préférez.
+Je vais donc descendre à la ligne huit et me laisser essayer d'exécuter cette fonction
+pour l'appeler avec une certaine contribution.
+Je vais donc taper Greet ci-dessous et je dirai bonjour à l'ordinateur.
+Je dirai "Bonjour, ordinateur".
+Je vais le sauvegarder.
+Et je dirai python de Greeting.py dans mon terminal, appuyez sur Entrée,
+et maintenant je devrais voir "bonjour, là", ce qui est vraiment sympa.
+Ceci est donc un exemple d’effet secondaire.
+Je vois quelque chose dans mon terminal.
+Mais une valeur de retour est légèrement différente.
+Une valeur de retour est une valeur qu'une fonction peut transmettre à mon programme
+à utiliser plus tard dans mon code.
+Et en fait, pour l'instant, je n'ai pas explicitement
+a dit que Greet renvoie n'importe quoi.
+Pour ce faire, je dois utiliser ce mot-clé appelé Return en Python.
+Donc, au lieu d'imprimer ici où imprimer
+produit un effet secondaire du texte à l'écran,
+laissez-moi essayer de renvoyer le texte réel.
+Je dirai pourquoi je ne reviens pas "bonjour, là"
+et pourquoi je ne répondrais pas « Je ne suis pas sûr de ce que tu veux dire » ?
+Donc, avec ce changement, j'ai maintenant dit que Greet avait un retour explicitement défini
+valeur.
+Si bonjour est dans l'entrée, la valeur de retour sera "bonjour, là".
+Si "hello" n'est pas dans l'entrée, la valeur de retour sera
+"Je ne suis pas sûr de ce que tu veux dire."
+Alors essayons à nouveau.
+Je dirai python de Greeting.py, et j'appuierai sur Entrée.
+Et je ne vois plus rien, mais ça ne veut pas dire que les choses sont cassées.
+Donc ce qui se passe maintenant, c'est que Greet renvoie une certaine valeur,
+mais je ne le capture pas encore vraiment ni ne l'utilise dans mon programme.
+Pour le capturer et l'utiliser plus tard, j'ai besoin
+pour m'assurer de stocker la valeur de retour à l'intérieur d'une variable.
+Et je peux le faire, disons, dans une variable appelée Greeting.
+Donc je dirai que la salutation est égale au résultat, ou au retour
+valeur d'appeler Greet avec cette entrée appelée "bonjour, ordinateur".
+Alors maintenant, ligne par ligne, ce qui va se passer, c'est que je vais d'abord lancer Greet
+et je donnerai l'entrée "bonjour, ordinateur".
+"Bonjour" est dans cette entrée, donc Greet me renverra la valeur "bonjour,
+là" et il le stockera ensuite en utilisant ce message d'accueil
+variable dans cet opérateur d'affectation, ce signe égal
+ici, à l'intérieur de cette variable appelée Greeting.
+Et maintenant, je pourrais réellement aller de l’avant et imprimer le message d’accueil lui-même.
+Donc, à la ligne neuf ici, j'imprimerai Salutation.
+Maintenant, je vais essayer ça.
+Je dirai python de Greeting.py et j'appuierai sur Entrée,
+et maintenant je vois "bonjour, là".
+Et si je faisais quelque chose comme, quel temps fait-il, comme ça ?
+Je dirai python de Greeting.py, et maintenant je vois "Je ne suis pas sûr de ce que tu veux dire".
+Donc, plutôt sympa.
+Maintenant, je vais répéter « bonjour, ordinateur ».
+Et remarquez que je peux prendre cette variable et la modifier de toutes sortes de manières.
+Avant, quand j'avais juste ces simples instructions d'impression dans Greet,
+pour revenir à quelque chose comme ça, imprimez "bonjour" et imprimez
+"Je ne suis pas sûr de ce que tu veux dire", c'était la seule chose que je pouvais imprimer.
+Mais maintenant, avec la valeur de retour, j'ai accès
+de toutes sortes de façons dont je pourrais modifier la valeur de retour plus tard dans mon code.
+Peut-être que je pourrais faire quelque chose comme ça.
+Si je pouvais peut-être dire...
+pourquoi n'imprime-je pas seulement le message d'accueil, mais pourquoi n'imprime-je pas quelque chose comme "hm"
+puis ajoutez le message d'accueil plus tard.
+Alors maintenant, tout commencera par « hm » suivi du salut.
+Je vais donc dire python Greeting.py, et maintenant il devrait dire "hm, bonjour, là".
+Ou, je pourrais dire quelque chose comme « quel temps fait-il ?
+"Quel temps fait-il."
+Maintenant, je pourrais dire python Greeting.py, et c'est un peu plus réfléchi.
+"Hm, je ne suis pas sûr de ce que tu veux dire."
+Et je pourrais même aller plus loin.
+Je pourrais répéter « bonjour, ordinateur ».
+Et pourquoi n'essaie-je pas d'avoir différents types de salutations ?
+Je pourrais dire une salutation, puis je pourrais dire, espace, "Carter", juste comme ça.
+Et maintenant, je pourrais dire python de Greeting.py, et il dit, oh, "bonjour,
+là, Carter."
+Ou, je pourrais faire salutation plus David, et maintenant il est écrit python salutation.py,
+puis "Bonjour, David" ou Rongxin.
+Je pourrais taper n'importe quel nom après cela et je pourrais en quelque sorte ajouter les noms des personnes
+à la fin.
+Comme vous pouvez le voir, la valeur de la valeur de retour
+c'est que cela nous permet de modifier des choses dans tout notre code
+et d'utiliser la sortie d'une fonction plus tard.
+Un effet secondaire est légèrement différent.
+Cela produit simplement un changement immédiatement, alors qu'une valeur de retour,
+vous pouvez l'utiliser dans tout notre code lorsque vous partez et créez de nouveaux programmes.

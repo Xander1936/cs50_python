@@ -1,0 +1,122 @@
+<img src="https://prod-edx-ai-translations-assets.s3.amazonaws.com/google-translate.png" alt="Traduit par le logo Google"><br><br>[GÉNÉRÉ AUTOMATIQUEMENT ]<br>[LOGO AUDIO]
+INTERVENANT : Donc, dans un instant, nous allons écrire un programme très simple.
+Et ce faisant, nous allons réfléchir à ce qu'est réellement un programme
+c'est en fin de journée.
+Nous avons donc vu jusqu'à présent que nous disposions d'un langage appelé Python.
+Et nous pouvons utiliser Python pour écrire des programmes.
+Et Python lui-même a tous ces outils à notre disposition
+pour réellement écrire ces programmes.
+Parmi eux se trouvent des choses comme les conditions, les variables,
+des boucles, et dans ce cas, surtout, des fonctions,
+où une fonction est un morceau de code qui prend une entrée
+et produit une certaine sortie.
+Vous pouvez le considérer comme un verbe que vous pouvez réellement
+exécuter à l’intérieur de votre propre programme.
+Alors ici, je vais créer un programme appelé hello.py
+en tapant le code hello dot py.
+Et je vais appuyer sur Entrée.
+Et j'obtiendrai ce fichier Python vierge.
+Je sais parce que ça se termine par .py ici.
+Et je veux appeler ou utiliser ma toute première fonction.
+Et une fonction intégrée à Python s'appelle la fonction d'impression,
+où la fonction d'impression prend du texte en entrée
+et produit en sortie ce texte dans mon terminal ci-dessous.
+Je vais donc taper print ici.
+Et je vais le suivre avec des parenthèses, juste comme ça.
+Et je tape "Bonjour tout le monde !"
+comme ça.
+Alors maintenant, j’ai utilisé ou appelé ma toute première fonction, print.
+Et peut-être qu'après, je taperai aussi print.
+C'est peut-être du CS50P, comme ça.
+Alors maintenant, j'ai un programme très simple.
+Et j'ai, dans ce cas, utilisé deux fonctions.
+Maintenant, si vous êtes nouveau, vous vous demandez peut-être comment savoir qu'il s'agit de fonctions ?
+Eh bien, il se trouve que les fonctions ont
+ces identifiants que vous pouvez utiliser pour déterminer quand vous êtes réellement
+en regardant une fonction.
+Maintenant, l'un de ces identifiants sont ces parenthèses ici.
+Remarquez comment j'ai appelé le nom de la fonction, print.
+Et je l'ai suivi de parenthèses, ouvertes et fermées ici.
+Ainsi, lorsque vous utilisez ou appelez des fonctions, vous êtes
+je vais souvent taper le nom de la fonction suivie
+par parenthèses, puis quelques entrées.
+Certaines fonctions peuvent même ne prendre aucune entrée.
+Vous pouvez les appeler un peu comme ceci : parenthèses imprimées, ouvertes et fermées.
+Et cela voudrait dire que cette fonction ne fonctionne pas
+prendre n'importe quelle entrée ou, dans ce cas, je ne lui ai donné aucune entrée sur la ligne 3.
+Mais j'ai bien sûr les lignes 1 et 2.
+Alors pour vous donner une idée de ce que feront ces fonctions, laissez-moi continuer
+et exécutez le programme.
+Je vais taper python hello.py ci-dessous pour exécuter ce programme de haut en bas
+de sorte que comme... d'abord, nous verrons que la fonction d'impression s'exécutera sur la ligne 1.
+Et puis sur la ligne 2, la deuxième fonction d'impression s'exécutera.
+Je vais donc appuyer sur Entrée ici.
+Et je devrais voir "Bonjour tout le monde !
+C'est CS50P" de haut en bas.
+Nous avons donc utilisé ces fonctions.
+Mais en tant que programmeur, vous souhaiterez peut-être aussi créer vos propres fonctions.
+Et en particulier, vous souhaiterez peut-être écrire des programmes qui
+sont composés de fonctions individuelles.
+Maintenant, pour définir votre propre fonction, c'est-à-dire
+pour nous dire quel code doit s'exécuter lorsque j'appelle ou utilise
+la fonction-- vous pouvez utiliser le mot-clé appelé def,
+D-E-F, où def signifie « définir ».
+Alors peut-être parce que c'est la fonction principale...
+Je suis sur le point d'écrire la fonction principale de mon programme...
+Je pourrais simplement l'appeler principal, définitivement principal, comme ça.
+Et je veux inclure une parenthèse ouverte et une parenthèse fermée,
+suivi de deux points.
+Et cela signifie alors que j'ai une nouvelle fonction que j'ai
+défini appelé main qui, dans ce cas, ne prendra aucune entrée particulière.
+Mais maintenant, si je veux dire à Python ou à mon programme
+en particulier quel code doit être exécuté lorsque j'utilise cette fonction,
+Je dois mettre en retrait ces lignes de code et les mettre dans cette définition ici.
+Alors pourquoi je ne prendrais pas ces deux, ces deux empreintes,
+et le mettre dans ma fonction appelée main ?
+Je vais les mettre en retrait tous les deux et les déplacer vers le haut.
+Et maintenant j'ai défini, encore une fois, une fonction
+appelé main qui ne prend aucune entrée particulière.
+Mais il exécute ces deux fonctions-- d'abord l'impression sur la ligne 2,
+puis l'impression sur la ligne 3.
+Alors maintenant que vous avez vu comment définir une fonction,
+vous pourriez réfléchir à comment ou à qui a défini la fonction d'impression pour nous
+parce qu'en ce moment, nous disons d'imprimer "Bonjour tout le monde !"
+Mais que signifie imprimer ?
+Que se passe-t-il pour imprimer quelque chose sur le terminal ?
+Eh bien, il se trouve que les développeurs Python
+défini ce qui se passe dans la fonction d'impression
+ailleurs dans la bibliothèque Python, que vous apprendrez
+nous en saurons davantage au fur et à mesure que nous avançons dans le cours.
+Mais pour l’instant, sachez simplement que vous pouvez utiliser cette fonction, imprimer.
+Mais ailleurs, quelqu'un avant vous l'a défini et autorisé
+vous de l'utiliser dans ce contexte, tout comme j'ai maintenant défini une fonction
+appelé principal ici.
+Alors laissez-moi aller exécuter ce programme maintenant.
+Je dirai python hello.py.
+Appuyez sur Entrée.
+Je ne vois rien, ce qui est peut-être surprenant
+si vous êtes nouveau car ici, j'ai dit que je vais définir une fonction appelée main.
+Et au sein de cette fonction, je veux faire ce qui suit.
+Je veux imprimer "Bonjour tout le monde !" puis imprimez « Voici CS50P ».
+Mais en Python, définir une fonction est différent de l'exécuter,
+ou ce terme technique appelé l'appeler.
+J'ai donc défini ma fonction appelée main.
+Mais je n'ai pas appelé principal.
+Et par convention, je peux le faire en utilisant deux nouvelles lignes sous ma définition
+ici puis en appelant main.
+Je vais donc maintenant exécuter tout ce que j'ai défini dans le cadre de ma fonction principale
+ici.
+Je vais taper à nouveau python hello.py, appuyer sur Entrée,
+et maintenant je devrais voir "Bonjour tout le monde !
+C'est le CS50P."
+Parce que ce programme se lit de haut en bas,
+il définira d'abord une fonction appelée main.
+Il dira alors quelles fonctions composent cette fonction, quelles fonctions doivent
+être exécuté lorsque j'appelle cette fonction.
+Et puis en bas, je l'appelle enfin sur la ligne 6.
+Et donc maintenant, dans ce cas, vous avez vu que tout mon programme est vraiment
+une fonction.
+Au fur et à mesure que vous partez et construisez de nouveaux et meilleurs programmes,
+tu verras une grande partie de ce que tu fais
+c'est simplement écrire des choses qui prennent des entrées et produisent des sorties.
+Et ces choses s’appellent des fonctions.

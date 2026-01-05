@@ -1,0 +1,167 @@
+<img src="https://prod-edx-ai-translations-assets.s3.amazonaws.com/google-translate.png" alt="Traduit par le logo Google"><br><br>[GÉNÉRÉ AUTOMATIQUEMENT ]<br>[LECTURE DE MUSIQUE]
+INTERVENANT : OK, maintenant, dans ce court métrage, nous allons
+pour jeter un œil à un autre élément constitutif de nos programmes.
+Dans ce cas, des variables.
+Et les variables sont simplement des conteneurs pour une valeur qui peut changer avec le temps.
+Alors disons que je veux créer un jeu de devinettes, où
+l'utilisateur peut deviner un nombre.
+Et je leur dirai s’ils ont bien ou mal deviné.
+Maintenant, il serait probablement intéressant d'avoir un moyen de faire référence à
+à la supposition de l'utilisateur dans mon programme.
+Quel chiffre ont-ils deviné ?
+Et c'est un excellent cas d'utilisation pour une variable.
+Je veux donc créer une variable en Python.
+Je peux le faire en tapant d'abord le nom de la variable.
+Alors, quel est un bon nom pour cette variable ?
+Je pourrais dire quelque chose comme devinez.
+Devinez donc le nom de notre variable, ou notre conteneur pour la valeur
+que vous allez nous donner pour que nous puissions stocker dans le temps.
+Je vais donc appeler cette supposition ici.
+Et maintenant, je veux attribuer à ce conteneur appelé deviner une valeur, un nombre
+à conserver selon la supposition de l'utilisateur.
+Supposons donc que la première estimation de l'utilisateur soit 10.
+Je pourrais stocker cette valeur, 10, en disant que deviner est égal à 10.
+Et ce signe égal ne signifie pas nécessairement que la supposition est égale à 10.
+maintenant, mais d'autant plus que nous allons attribuer cette valeur
+10 pour être à l’intérieur du conteneur que nous allons appeler deviner.
+Et maintenant que j'ai fait ça, si je veux imprimer la supposition,
+voir ce qu'il y a à l'intérieur de ce conteneur, je peux le faire sur la deuxième ligne.
+Je pourrais dire, imprimez, devinez.
+Maintenant, je dirai python de Guess.py, et je devrais en voir 10 imprimés.
+sur l'écran.
+Maintenant, les variables deviennent vraiment puissantes lorsque nous les combinons
+avec des choses comme des fonctions.
+Essayons donc de créer notre propre fonction qui puisse faire deviner l'utilisateur.
+Maintenant, une façon de procéder consiste à définir une nouvelle fonction.
+Et je pourrais l'appeler peut-être comme get_guess.
+Alors je vais dire def, définissez-moi une fonction, appelée get_guess.
+Et cela ne nécessitera aucune contribution.
+Mais je vais ensuite, à l'intérieur de cette fonction, définir moi-même une variable appelée deviner.
+Et je vais le mettre égal à 10 ici, comme je l'ai fait auparavant.
+Et maintenant, cette fonction me reviendra, comme nous l'avons vu dans la valeur de retour
+bref, cette supposition ici.
+Retournez deviner lui-même.
+Maintenant, en bas, je pourrais dire, imprimez get_guess, juste
+comme ça, qui exécutera la fonction get_guess,
+puis imprimez la valeur de retour, qui dans ce cas
+est-ce que cette variable s'appelle deviner.
+Je dirai donc python de deviner.py.
+Et je devrais en revoir 10.
+Or, ce ne serait pas un bon programme si l'utilisateur
+a dû ouvrir Guess.py et changer sa supposition à chaque fois.
+Donc, idéalement, nous les laisserions saisir leur supposition dans le terminal.
+Et il existe une fonction pour cela, appelée input en Python.
+Je pourrais donc définir cette variable, au lieu d'être égale au nombre 10,
+égal à ce que l'utilisateur saisit sur le terminal.
+Et je pourrais dire entrez, juste comme ça, entrez, entrez une supposition.
+Alors maintenant, avant d'attribuer cette variable appelée deviner une valeur,
+nous allons exécuter la fonction d'entrée.
+Nous imprimerons ce texte, saisirons une supposition et tout ce que l'utilisateur saisira
+sera désormais stocké dans cette variable appelée deviner.
+Alors essayons.
+Je dirai python de deviner.py.
+Et maintenant, je vais taper 20.
+Et je devrais voir que j'en ai imprimé 20.
+Cela signifie donc que la valeur de retour de get_guess est 20.
+Et si je refaisais python de Guess.py et que j'entrais 5 ?
+Eh bien, dans ce cas, il semble que la valeur de retour de get_guess change
+pendant que je tape des chiffres ici.
+C'est donc plutôt pratique pour moi.
+Maintenant, et si j'avais aussi un moyen de comparer la supposition à un nombre réel ?
+ici.
+Eh bien, je pourrais aller de l'avant et définir la partie principale de mon programme
+et commencez à travailler sur la fonctionnalité permettant de vérifier le numéro que l'utilisateur a réellement
+nous a donné.
+Je dirai donc de définir la fonction principale maintenant.
+Et à l'intérieur d'ici, je créerai peut-être une nouvelle variable appelée deviner.
+Devinez égal.
+Et puis dites get_guess.
+Alors maintenant, ce qui va se passer, c'est que get_guess va s'exécuter,
+et sa valeur sera attribuée ici à la variable de supposition.
+Maintenant, une question que vous pourriez vous poser est
+il semble que j'utilise ces variables plusieurs fois.
+Et n'est-ce pas quelque chose que je ne devrais pas faire ?
+Eh bien, il s'avère que parce que ces variables sont à l'intérieur
+de fonctions différentes, ils peuvent être utilisés dans différents contextes, auquel cas
+ils ne feront jamais référence à cette même valeur.
+Ils peuvent être séparés, disons, par ces deux fonctions.
+Alors maintenant, je vais continuer et je vais exécuter python de deviner.py.
+En fait, avant de faire ça, laissez-moi aller de l'avant et courir
+la fonction principale ci-dessous.
+Et laissez-moi essayer d'exécuter Python de Guess.py.
+Et aussi, vous entrez une supposition.
+Je vais taper 10.
+Rien pour le moment.
+Mais je n’ai vraiment rien imprimé ici.
+Alors pourquoi ne pas continuer et imprimer maintenant la supposition que j'ai reçue de l'utilisateur.
+Et maintenant, j’en vois 10 au total.
+Et encore une fois, cela a fonctionné, car ces deux variables sont à l'intérieur
+de ce que nous appelons différentes portées.
+Cette variable fait partie de la portée de cette fonction, get_guess.
+Alors que cette variable de supposition entre dans le cadre de cette fonction,
+appelé principal.
+Alors allons-y et comparons les chiffres ici.
+Et le nombre auquel je pense est le numéro appelé 50.
+Je dirai donc que si la supposition est égale à 50, pourquoi ne pas imprimer correctement.
+Juste comme ça.
+Ou disons que peut-être que l'estimation n'est pas 50.
+Dans ce cas, j'imprimerai...
+Je vais imprimer incorrectement.
+Juste comme ça.
+Voilà donc maintenant notre programme dans son intégralité.
+Et c’est simplement une question que nous posons.
+Si la supposition est égale au nombre 50, nous imprimerons la réponse correcte.
+Si ce n'est pas le cas, nous imprimerons des informations incorrectes.
+Alors maintenant, je vais continuer et je vais exécuter Python de Guess.py, appuyez sur Entrée.
+Et je dirai, peut-être que je vais deviner 50.
+Mais je me trompe.
+Hmm.
+Il semble donc que j'ai tapé le chiffre 50,
+mais quand je suis allé vérifier si la supposition était égale à ce nombre 50,
+cela ne semblait pas être correct - je n'ai pas semblé voir qu'il s'agissait du même numéro.
+Maintenant, c'est un scénario un peu délicat si vous débutez en programmation.
+Mais c'est aussi un modèle qui nous montre les différents types de variables
+nous pouvons avoir.
+Maintenant, il s’avère qu’en Python, il existe
+de nombreux types de variables que vous pouvez avoir.
+L’un d’eux étant un nombre entier, comme dans ce nombre 50 ici.
+Et l'un d'eux étant une chaîne, où une chaîne est
+une collection de personnages.
+Et dans ce cas, lorsque j'utilise la fonction input,
+En fait, je n'obtiens pas le nombre entier 50, mais la chaîne de nombres, comme 5-0.
+Donc, pour illustrer cela très rapidement, je dirai, c'est le nombre 50,
+mais c'est la chaîne 50.
+Et si je devais dire, est-ce que 50 est égal à la chaîne 50,
+Je dirais qu'en réalité, ils ne sont pas égaux.
+Ceci est donc un exemple de différents types de variables.
+Et il est souvent utile de comparer des variables du même type,
+parce que si tu comparais, disons, le mot chat au nombre
+50, ça n'a pas vraiment de sens.
+Essayons donc de convertir le résultat de l'entrée
+fonction à un nombre entier.
+Et je peux le faire en utilisant cette fonction appelée int, qui prend du texte
+et le convertit, ou du moins essaie de le convertir en nombre entier,
+comme 50 ou 25, par exemple.
+Alors maintenant, je vais stocker à l'intérieur de cette variable de supposition,
+à l'intérieur de la fonction get_guess, le nombre 50.
+Et puis plus tard, je comparerai ce chiffre 50 avec le chiffre 50
+en bas.
+Je dirai donc, python de Guess.py, appuyez sur Entrée, et je dirai 50.
+Et maintenant je vois que c'est correct.
+Je dirai python de Guess.py, et laissez-moi essayer maintenant 25.
+Et je suppose que c'est incorrect.
+Supposons que je souhaite que l'utilisateur tape réellement le...
+comme disons, tapez 50, par exemple.
+Ou 10, juste comme ça.
+Ce serait un exemple de chaîne, pas un nombre entier comme un entier.
+Je pourrais donc modifier mon programme.
+Je pourrais simplement inverser l'int à partir de cela, et maintenant cela me donnera juste du texte brut.
+Et je pourrais comparer.
+Je pourrais dire, est-ce que deviner est égal à cette chaîne appelée 50 ?
+Je pourrais vérifier ça.
+Je dirai python Guess.py, et maintenant je dirai 50, et cela semble être correct.
+Je pourrais dire python, deviner.py et deviner 10, et cela semble incorrect.
+Le type de variable que vous utilisez dépend donc souvent du contexte.
+Et au fur et à mesure que vous écrivez plus de programmes,
+j'espère que vous verrez à quel point les variables peuvent être puissantes
+et quel type pourrait le mieux vous convenir pour chaque scénario.
